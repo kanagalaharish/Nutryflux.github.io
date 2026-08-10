@@ -11,22 +11,30 @@
       background-color: #ffffff;
       color: #333;
     }
-    header {
+    /* Logo styling */
+    .logo {
       background-color: #B00060; /* NutryFlux theme */
       color: white;
-      padding: 40px 20px;
+      padding: 20px;
       text-align: center;
     }
-    header img {
-      max-width: 160px;
+    .logo h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 2px;
     }
-    h1 {
-      font-size: 2.8em;
-      margin: 10px 0;
+    .logo p {
+      margin: 5px 0;
+      font-size: 1em;
     }
-    h2 {
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h2 {
       font-weight: 300;
       margin: 0 0 20px;
+      color: #B00060;
     }
     .services {
       display: flex;
@@ -57,6 +65,11 @@
       margin: 20px auto;
       display: block;
     }
+    .product h3 {
+      color: #B00060;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
     footer {
       background: #B00060;
       color: white;
@@ -72,35 +85,32 @@
   </style>
 </head>
 <body>
+  <!-- Logo crafted in HTML -->
+  <div class="logo">
+    <h1>NUTRY FLUX™</h1>
+    <p>WWW.NUTRYFLUX.COM</p>
+    <p>PREMIUM WATER | CUSTOMER BRAND BOTTLING | ELITE BOTTLING</p>
+  </div>
+
   <header>
-    <img src="logo.png" alt="NutryFlux Logo">
-    <h1>NutryFlux™</h1>
-    <h2>Premium Water | Elite Bottling</h2>
+    <h2>Hydration Redefined</h2>
+    <p>NutryFlux™ brings you premium bottled water with unmatched purity and mineral balance.</p>
   </header>
 
   <section class="services">
     <div class="service">
-      <h3>Home Delivery</h3>
-      <p>Get NutryFlux™ Premium Water delivered straight to your doorstep.</p>
+      <h3>🚚 Home Delivery</h3>
+      <p>Fresh bottles delivered to your doorstep, ensuring convenience and reliability.</p>
     </div>
     <div class="service">
-      <h3>Office Supply</h3>
-      <p>Keep your workplace hydrated with our reliable bulk delivery service.</p>
+      <h3>🏢 Office Supply</h3>
+      <p>Keep your teams refreshed with bulk supply options tailored for workplaces.</p>
     </div>
     <div class="service">
-      <h3>Mineral Rich</h3>
-      <p>Crafted with balanced minerals for health and refreshment.</p>
+      <h3>💧 Mineral Rich</h3>
+      <p>Balanced minerals for health, taste, and everyday hydration excellence.</p>
     </div>
   </section>
 
   <section class="product">
-    <h2>Our Signature Bottle</h2>
-    <img src="bottle.png" alt="NutryFlux Premium Water Bottle">
-    <p>Experience hydration redefined with NutryFlux™ Premium Water. Bottled with care, crafted for excellence.</p>
-  </section>
-
-  <footer>
-    <p>© 2026 NutryFlux™ | <a href="http://www.nutryflux.com">www.nutryflux.com</a></p>
-  </footer>
-</body>
-</html>
+    <h3>Our Signature
